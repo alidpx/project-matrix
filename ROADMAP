@@ -2,7 +2,7 @@ Roadmap
 
 A lightweight, Godot-inspired game engine built in C using Raylib.
 
-Current work: Implementing multi-window support for both Linux and Windows.
+Current work: 25073 gaps left, one of the hardest task aka Multi window is done for both linux and windows, but it took more development time than planed.
 
 Part 0: Foundation
 - [x] Create a frozen reference doc for Godot 4.7

@@ -1,13 +1,15 @@
-# Roadmap
+Roadmap
 
 A lightweight, Godot-inspired game engine built in C using Raylib.
 
-## Part 0: Foundation
+Current work: Implementing multi-window support for both Linux and Windows.
+
+Part 0: Foundation
 - [x] Create a frozen reference doc for Godot 4.7
 - [x] Write the basic roadmap
-- [ ] Update the roadmap and fix grammar
+- [X] Update the roadmap and fix grammar
 
-## Part 1: 2D Core & First Release
+Part 1: 2D Core & First Release
 - [ ] Add all non 3D Godot nodes
 - [ ] Build an add-on system similar to Godot
 - [ ] Add Linux and Windows standalone exports
@@ -22,11 +24,12 @@ A lightweight, Godot-inspired game engine built in C using Raylib.
 - [ ] Add Android export support
 - [ ] Package finished release builds into `.tar.gz` and `.zip` archives
 
-## Part 2: Workflow & App Development
+Part 2: Workflow & App Development
 - [ ] Start building non-1:1 features (unique to this engine)
 - [ ] Add quality of life nodes to speed up development
 - [ ] Polish the workflow so it feels smooth and less tedious
 - [ ] Make the engine fully capable of general app development
 
-## Part 3: Future Exploration
+Part 3: Future Exploration
+- [ ] Whole engine inside ESP32-S3-N16R8
 - [ ] 3D support?

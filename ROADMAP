@@ -2,7 +2,7 @@ Roadmap
 
 A lightweight, Godot-inspired game engine built in C using Raylib.
 
-Current work: 13544 gaps left, remaining gaps are extremely difficult and need time, they are a core part of the engine such as Navigation
+Current work: Most of nodes are done, next work is hunting remaining nodes.
 
 Part 0: Foundation
 - [x] Create a frozen reference doc for Godot 4.7
@@ -10,8 +10,8 @@ Part 0: Foundation
 - [X] Update the roadmap and fix grammar
 
 Part 1: 2D Core & First Release
-- [ ] Add all non 3D Godot nodes (57 left)
-- [ ] Add all missing none 3D Godot things (13544 left)
+- [ ] Add all non 3D Godot nodes (12 left)
+- [ ] Add all missing none 3D Godot things (13154 left)
 - [ ] Build an add-on system similar to Godot
 - [ ] Add Linux and Windows standalone exports
 - [ ] Recreate and run all official Godot 2D demo projects

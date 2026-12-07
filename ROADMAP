@@ -2,7 +2,7 @@ Roadmap
 
 A lightweight, Godot-inspired game engine built in C using Raylib.
 
-Current work: Auditing the code and debuging
+Current work: stuck on image encoder decoder in pure C.
 
 Part 0: Foundation
 - [x] Create a frozen reference doc for Godot 4.7

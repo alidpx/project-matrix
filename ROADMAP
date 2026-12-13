@@ -2,7 +2,7 @@ Roadmap
 
 A lightweight, Godot-inspired game engine built in C using Raylib.
 
-Current work: stuck on image encoder decoder in pure C.
+Current work: Engine is "done" but not really, will keep working on bugs rahter than wrting text.
 
 Part 0: Foundation
 - [x] Create a frozen reference doc for Godot 4.7
@@ -11,11 +11,12 @@ Part 0: Foundation
 
 Part 1: 2D Core & First Release
 - [x] Add all non 3D Godot nodes
+- [x] Build an add-on system similar to Godot
+- [x] Add Linux and Windows standalone exports
+- [x] Create a frozen reference doc for Godot 4.8
 - [~] Add all missing none 3D Godot things
-- [ ] Build an add-on system similar to Godot
-- [ ] Add Linux and Windows standalone exports
+- [~] Add a proper editor/engine theme (Amber blue)
 - [ ] Recreate and run all official Godot 2D demo projects
-- [ ] Add a proper editor/engine theme (Amber blue)
 - [ ] Stress test the engine with a real, non demo project
 - [ ] Soft launch the engine to gather early community feedback
 - [ ] Apply community feedback

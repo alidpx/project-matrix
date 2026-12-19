@@ -1,8 +1,8 @@
 Roadmap
 
-A lightweight, Godot-inspired game engine built in C using Raylib.
+A lightweight, Godot-inspired game engine in C, using Raylib for the editor and pure C for the engine with a built-in compiler.
 
-Current work: working on making a tiny C compiler inside the engine.
+Current work: The engine itself is being compiled with its own built-in compiler, and finding problems and missing features and fixing them
 
 Part 0: Foundation
 - [x] Create a frozen reference doc for Godot 4.7
@@ -17,7 +17,9 @@ Part 1: 2D Core & First Release
 - [x] Add all missing non-3D Godot things
 - [x] Add a proper editor/engine theme (Amber blue)
 - [x] Creating a smart exporter (a program that uses only text and UI will have zero navigation and audio)
-- [~] Making the engine self-contained (meaning it has a built-in C compiler)
+- [x] Making the engine self-contained (meaning it has a built-in C compiler)
+- [~] Add inline assembly to built-in C compiler
+- [ ] Optimizing the engine and built-in compiler heavily
 - [ ] Recreate and run all official Godot 2D demo projects
 - [ ] Stress test the engine with a real, non-demo project
 - [ ] Rework editor UI
@@ -34,6 +36,7 @@ Part 2: Workflow & App Development
 - [~] Start building non-1:1 features (unique to this engine)
 - [ ] Add quality of life nodes to speed up development
 - [~] Polish the workflow so it feels smooth and less tedious
+- [ ] ARM CPU support
 - [ ] Make the engine fully capable of general app development
 
 Part 3: Future Exploration

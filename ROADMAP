@@ -2,22 +2,25 @@ Roadmap
 
 A lightweight, Godot-inspired game engine built in C using Raylib.
 
-Current work: Engine is "done" but not really, will keep working on bugs rahter than wrting text.
+Current work: working on making a tiny C compiler inside the engine.
 
 Part 0: Foundation
 - [x] Create a frozen reference doc for Godot 4.7
 - [x] Write the basic roadmap
-- [X] Update the roadmap and fix grammar
+- [x] Update the roadmap and fix grammar
 
 Part 1: 2D Core & First Release
-- [x] Add all non 3D Godot nodes
+- [x] Add all non-3D Godot nodes
 - [x] Build an add-on system similar to Godot
 - [x] Add Linux and Windows standalone exports
 - [x] Create a frozen reference doc for Godot 4.8
-- [~] Add all missing none 3D Godot things
-- [~] Add a proper editor/engine theme (Amber blue)
+- [x] Add all missing non-3D Godot things
+- [x] Add a proper editor/engine theme (Amber blue)
+- [x] Creating a smart exporter (a program that uses only text and UI will have zero navigation and audio)
+- [~] Making the engine self-contained (meaning it has a built-in C compiler)
 - [ ] Recreate and run all official Godot 2D demo projects
-- [ ] Stress test the engine with a real, non demo project
+- [ ] Stress test the engine with a real, non-demo project
+- [ ] Rework editor UI
 - [ ] Soft launch the engine to gather early community feedback
 - [ ] Apply community feedback
 - [ ] Clean up the codebase (fix grammar, refactor spaghetti code)
@@ -28,11 +31,11 @@ Part 1: 2D Core & First Release
 - [ ] Package finished release builds into `.tar.gz` and `.zip` archives
 
 Part 2: Workflow & App Development
-- [ ] Start building non-1:1 features (unique to this engine)
+- [~] Start building non-1:1 features (unique to this engine)
 - [ ] Add quality of life nodes to speed up development
-- [ ] Polish the workflow so it feels smooth and less tedious
+- [~] Polish the workflow so it feels smooth and less tedious
 - [ ] Make the engine fully capable of general app development
 
 Part 3: Future Exploration
-- [ ] Whole engine inside ESP32-S3-N16R8
+- [ ] Whole engine inside ESP32-S3-N16R8 (since engine has a compiler that builds for both Linux and Windows, this has become a really hard challenge)
 - [ ] 3D support?
